@@ -1,12 +1,11 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Letter Exchange —— 字母交易所，一款文字股市玩法游戏（Node 22，标准库 only）：
+// game/ 是本作的静态文件，桌面浏览器可离线加载（game/index.html 及其 ES 模块，
+// 无外部库、无网络请求）；main.ts 把 game/ 和 screenshots/ 从本文件旁边复制到
+// /output，并写出 /output/dossier.json（评委读的摘要），用的是随附的 make.fun 库。
+// 玩法：每个字母都有实时价格，玩家用金币买字母、拼出真词再卖掉换回金币；
+// 每卖出一个词，该词用到的字母价格上涨 20%，价格随供需实时波动。
+// 一局 10 回合，100 金币开局；在回合耗尽前赚到尽可能多的金币。
+// 截图放在 screenshots/（PNG 或 JPEG，按名字排序，第一张是封面）。
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
